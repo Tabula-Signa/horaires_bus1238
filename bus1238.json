@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "04/12/2026 06:14",
+  "updatedAt": "04/12/2026 06:21",
   "notice": "",
   "directions": [
     {
@@ -12,13 +12,13 @@
         {
           "label": "Prochain passage",
           "a": {
-            "time": "06:44",
-            "status": "on-time",
-            "detail": "À l'heure",
+            "time": "06:47",
+            "status": "late",
+            "detail": "Retard estimé : +5 min",
             "timeSource": "realtime"
           },
           "b": {
-            "time": "06:57",
+            "time": "06:56",
             "status": "late",
             "detail": "Retard estimé : +5 min",
             "timeSource": "realtime"
