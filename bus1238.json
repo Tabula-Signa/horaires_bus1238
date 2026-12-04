@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "04/12/2026 12:07",
+  "updatedAt": "04/12/2026 12:14",
   "notice": "",
   "directions": [
     {
@@ -11,21 +11,6 @@
       "rows": [
         {
           "label": "Prochain passage",
-          "a": {
-            "time": "12:11",
-            "status": "late",
-            "detail": "Retard estimé : +2 min",
-            "timeSource": "realtime"
-          },
-          "b": {
-            "time": "12:19",
-            "status": "on-time",
-            "detail": "À l'heure",
-            "timeSource": "realtime"
-          }
-        },
-        {
-          "label": "Passage suivant",
           "a": {
             "time": "12:47",
             "status": "on-time",
@@ -38,6 +23,21 @@
             "detail": "Retard estimé : +11 min",
             "timeSource": "realtime"
           }
+        },
+        {
+          "label": "Passage suivant",
+          "a": {
+            "time": "13:27",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "13:44",
+            "status": "late",
+            "detail": "Retard estimé : +7 min",
+            "timeSource": "realtime"
+          }
         }
       ]
     },
@@ -46,7 +46,38 @@
       "title": "Sens Boisemont Montrouge → Cergy Préfecture",
       "stopA": "Passage à Boisemont Montrouge",
       "stopB": "Arrivée à Cergy-Préfecture",
-      "rows": []
+      "rows": [
+        {
+          "label": "Prochain passage",
+          "a": {
+            "time": "12:41",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "13:06",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          }
+        },
+        {
+          "label": "Passage suivant",
+          "a": {
+            "time": "13:11",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "13:41",
+            "status": "late",
+            "detail": "Retard estimé : +4 min",
+            "timeSource": "realtime"
+          }
+        }
+      ]
     }
   ]
 }
