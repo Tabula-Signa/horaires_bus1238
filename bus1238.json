@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "08/12/2026 10:49",
+  "updatedAt": "08/12/2026 10:56",
   "notice": "",
   "directions": [
     {
@@ -21,6 +21,21 @@
             "time": "11:45",
             "status": "late",
             "detail": "Retard estimé : +8 min",
+            "timeSource": "realtime"
+          }
+        },
+        {
+          "label": "Passage suivant",
+          "a": {
+            "time": "12:51",
+            "status": "late",
+            "detail": "Retard estimé : +3 min",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "12:58",
+            "status": "on-time",
+            "detail": "À l'heure",
             "timeSource": "realtime"
           }
         }
