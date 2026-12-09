@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "09/12/2026 16:14",
+  "updatedAt": "09/12/2026 16:21",
   "notice": "",
   "directions": [
     {
@@ -46,7 +46,23 @@
       "title": "Sens Boisemont Montrouge → Cergy Préfecture",
       "stopA": "Passage à Boisemont Montrouge",
       "stopB": "Arrivée à Cergy-Préfecture",
-      "rows": []
+      "rows": [
+        {
+          "label": "Prochain passage",
+          "a": {
+            "time": "17:16",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "17:46",
+            "status": "early",
+            "detail": "Avance estimée : 2 min",
+            "timeSource": "realtime"
+          }
+        }
+      ]
     }
   ]
 }
