@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "11/12/2026 18:14",
+  "updatedAt": "11/12/2026 18:21",
   "notice": "",
   "directions": [
     {
@@ -8,7 +8,23 @@
       "title": "Sens Boisemont Montrouge → La Taillette",
       "stopA": "Passage à Boisemont Montrouge",
       "stopB": "Arrivée à La Taillette",
-      "rows": []
+      "rows": [
+        {
+          "label": "Prochain passage",
+          "a": {
+            "time": "18:47",
+            "status": "late",
+            "detail": "Retard estimé : +5 min",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "18:57",
+            "status": "late",
+            "detail": "Retard estimé : +5 min",
+            "timeSource": "realtime"
+          }
+        }
+      ]
     },
     {
       "id": "vers-cergy-prefecture",
@@ -19,21 +35,6 @@
         {
           "label": "Prochain passage",
           "a": {
-            "time": "18:19",
-            "status": "late",
-            "detail": "Retard estimé : +4 min",
-            "timeSource": "realtime"
-          },
-          "b": {
-            "time": "18:48",
-            "status": "late",
-            "detail": "Retard estimé : +2 min",
-            "timeSource": "realtime"
-          }
-        },
-        {
-          "label": "Passage suivant",
-          "a": {
             "time": "18:37",
             "status": "late",
             "detail": "Retard estimé : +2 min",
@@ -43,6 +44,21 @@
             "time": "19:01",
             "status": "on-time",
             "detail": "À l'heure",
+            "timeSource": "realtime"
+          }
+        },
+        {
+          "label": "Passage suivant",
+          "a": {
+            "time": "19:10",
+            "status": "on-time",
+            "detail": "À l'heure",
+            "timeSource": "realtime"
+          },
+          "b": {
+            "time": "20:12",
+            "status": "late",
+            "detail": "Retard estimé : +36 min",
             "timeSource": "realtime"
           }
         }
