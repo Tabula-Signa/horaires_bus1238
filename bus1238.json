@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "11/12/2026 18:35",
+  "updatedAt": "11/12/2026 18:42",
   "notice": "",
   "directions": [
     {
@@ -8,23 +8,7 @@
       "title": "Sens Boisemont Montrouge → La Taillette",
       "stopA": "Passage à Boisemont Montrouge",
       "stopB": "Arrivée à La Taillette",
-      "rows": [
-        {
-          "label": "Prochain passage",
-          "a": {
-            "time": "18:48",
-            "status": "late",
-            "detail": "Retard estimé : +6 min",
-            "timeSource": "realtime"
-          },
-          "b": {
-            "time": "18:57",
-            "status": "late",
-            "detail": "Retard estimé : +5 min",
-            "timeSource": "realtime"
-          }
-        }
-      ]
+      "rows": []
     },
     {
       "id": "vers-cergy-prefecture",
@@ -34,21 +18,6 @@
       "rows": [
         {
           "label": "Prochain passage",
-          "a": {
-            "time": "18:37",
-            "status": "late",
-            "detail": "Retard estimé : +2 min",
-            "timeSource": "realtime"
-          },
-          "b": {
-            "time": "19:01",
-            "status": "on-time",
-            "detail": "À l'heure",
-            "timeSource": "realtime"
-          }
-        },
-        {
-          "label": "Passage suivant",
           "a": {
             "time": "19:10",
             "status": "on-time",
