@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "15/12/2026 11:14",
+  "updatedAt": "15/12/2026 11:21",
   "notice": "",
   "directions": [
     {
@@ -18,9 +18,9 @@
             "timeSource": "realtime"
           },
           "b": {
-            "time": "11:40",
+            "time": "11:39",
             "status": "late",
-            "detail": "Retard estimé : +4 min",
+            "detail": "Retard estimé : +2 min",
             "timeSource": "realtime"
           }
         },
