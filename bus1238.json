@@ -1,6 +1,6 @@
 {
   "serviceState": "active",
-  "updatedAt": "23/12/2026 10:14",
+  "updatedAt": "23/12/2026 10:21",
   "notice": "",
   "directions": [
     {
@@ -18,9 +18,9 @@
             "timeSource": "realtime"
           },
           "b": {
-            "time": "11:00",
-            "status": "late",
-            "detail": "Retard estimé : +5 min",
+            "time": "10:56",
+            "status": "on-time",
+            "detail": "À l'heure",
             "timeSource": "realtime"
           }
         },
@@ -50,13 +50,13 @@
         {
           "label": "Prochain passage",
           "a": {
-            "time": "10:51",
+            "time": "10:53",
             "status": "on-time",
             "detail": "À l'heure",
             "timeSource": "realtime"
           },
           "b": {
-            "time": "11:17",
+            "time": "11:19",
             "status": "on-time",
             "detail": "À l'heure",
             "timeSource": "realtime"
